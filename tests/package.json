@@ -1,0 +1,12 @@
+{
+  "name": "chat-app-e2e",
+  "private": true,
+  "type": "module",
+  "description": "E2E-проверка чата в двух вкладках браузера",
+  "scripts": {
+    "e2e": "node chat-e2e.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.56.1"
+  }
+}
